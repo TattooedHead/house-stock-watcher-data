@@ -1,5 +1,20 @@
 [
   {
+    "transaction_date": "11/23/2026",
+    "disclosure_date": "11/30/2026",
+    "ticker": "KO",
+    "asset_description": "Coca-Cola Company",
+    "asset_type": "Stock",
+    "type": "Sale",
+    "amount": "$15,001 - $50,000",
+    "amount_mid": 32500,
+    "representative": "Debbie Dingell",
+    "district": "MI06",
+    "owner": "Self",
+    "filing_id": "20035601",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+  },
+  {
     "transaction_date": "11/24/2026",
     "disclosure_date": "11/25/2026",
     "ticker": "HD",
