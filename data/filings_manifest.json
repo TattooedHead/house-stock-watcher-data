@@ -36041,6 +36041,12 @@
     "trades": 1,
     "year": 2026
   },
+  "20036879": {
+    "fetched_at": "2026-12-05",
+    "jammed": 4,
+    "trades": 0,
+    "year": 2026
+  },
   "20036883": {
     "fetched_at": "2026-11-24",
     "jammed": 1,
@@ -36063,6 +36069,30 @@
     "fetched_at": "2026-11-30",
     "jammed": 0,
     "trades": 3,
+    "year": 2026
+  },
+  "20037952": {
+    "fetched_at": "2026-12-05",
+    "jammed": 3,
+    "trades": 6,
+    "year": 2026
+  },
+  "20037954": {
+    "fetched_at": "2026-12-05",
+    "jammed": 1,
+    "trades": 0,
+    "year": 2026
+  },
+  "20037956": {
+    "fetched_at": "2026-12-05",
+    "jammed": 1,
+    "trades": 0,
+    "year": 2026
+  },
+  "20037958": {
+    "fetched_at": "2026-12-05",
+    "jammed": 1,
+    "trades": 0,
     "year": 2026
   },
   "8213744": {
