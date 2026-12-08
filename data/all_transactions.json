@@ -1,5 +1,35 @@
 [
   {
+    "transaction_date": "11/16/2026",
+    "disclosure_date": "12/04/2026",
+    "ticker": "PG",
+    "asset_description": "Procter & Gamble Company",
+    "asset_type": "Stock",
+    "type": "Purchase",
+    "amount": "$1,001 - $15,000",
+    "amount_mid": 8000,
+    "representative": "Lloyd Doggett",
+    "district": "TX37",
+    "owner": "Self",
+    "filing_id": "20037960",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf"
+  },
+  {
+    "transaction_date": "11/12/2026",
+    "disclosure_date": "12/04/2026",
+    "ticker": "MCD",
+    "asset_description": "McDonald's Corporation Common Stock",
+    "asset_type": "Stock",
+    "type": "Sale",
+    "amount": "$1,001 - $15,000",
+    "amount_mid": 8000,
+    "representative": "Mike Kelly",
+    "district": "PA16",
+    "owner": "Spouse",
+    "filing_id": "20037961",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf"
+  },
+  {
     "transaction_date": "11/23/2026",
     "disclosure_date": "11/30/2026",
     "ticker": "KO",
@@ -13,6 +43,21 @@
     "owner": "Self",
     "filing_id": "20035601",
     "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+  },
+  {
+    "transaction_date": "10/29/2026",
+    "disclosure_date": "11/30/2026",
+    "ticker": "PNFP",
+    "asset_description": "Pinnacle Financial Partners, Inc. - Common Stock F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: INVESTMENT",
+    "asset_type": "Stock",
+    "type": "Sale",
+    "amount": "$15,001 - $50,000",
+    "amount_mid": 32500,
+    "representative": "Greg Steube",
+    "district": "FL17",
+    "owner": "Spouse",
+    "filing_id": "20035057",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf"
   },
   {
     "transaction_date": "11/24/2026",
