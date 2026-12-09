@@ -36077,6 +36077,18 @@
     "trades": 3,
     "year": 2026
   },
+  "20037940": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 19,
+    "year": 2026
+  },
+  "20037942": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 1,
+    "year": 2026
+  },
   "20037952": {
     "fetched_at": "2026-12-05",
     "jammed": 3,
@@ -36109,6 +36121,24 @@
   },
   "20037961": {
     "fetched_at": "2026-12-08",
+    "jammed": 1,
+    "trades": 1,
+    "year": 2026
+  },
+  "20037974": {
+    "fetched_at": "2026-12-09",
+    "jammed": 1,
+    "trades": 4,
+    "year": 2026
+  },
+  "20037975": {
+    "fetched_at": "2026-12-09",
+    "jammed": 1,
+    "trades": 0,
+    "year": 2026
+  },
+  "20037987": {
+    "fetched_at": "2026-12-09",
     "jammed": 1,
     "trades": 1,
     "year": 2026
@@ -50881,6 +50911,60 @@
   },
   "9116403": {
     "fetched_at": "2026-11-12",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116421": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116422": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116423": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116425": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116426": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116427": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116428": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116429": {
+    "fetched_at": "2026-12-09",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116430": {
+    "fetched_at": "2026-12-09",
     "jammed": 0,
     "trades": 0,
     "year": 2026
