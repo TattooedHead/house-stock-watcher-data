@@ -25685,6 +25685,12 @@
     "trades": 1,
     "year": 2022
   },
+  "20021826": {
+    "fetched_at": "2026-12-18",
+    "jammed": 0,
+    "trades": 3,
+    "year": 2026
+  },
   "20021828": {
     "fetched_at": null,
     "jammed": 0,
@@ -36137,6 +36143,12 @@
     "trades": 1,
     "year": 2026
   },
+  "20037968": {
+    "fetched_at": "2026-12-18",
+    "jammed": 0,
+    "trades": 1,
+    "year": 2026
+  },
   "20037974": {
     "fetched_at": "2026-12-09",
     "jammed": 1,
@@ -36177,6 +36189,12 @@
     "fetched_at": "2026-12-11",
     "jammed": 0,
     "trades": 4,
+    "year": 2026
+  },
+  "20038024": {
+    "fetched_at": "2026-12-18",
+    "jammed": 3,
+    "trades": 0,
     "year": 2026
   },
   "20038026": {
