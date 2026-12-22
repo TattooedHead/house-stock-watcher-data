@@ -36071,6 +36071,12 @@
     "trades": 0,
     "year": 2026
   },
+  "20036884": {
+    "fetched_at": "2026-12-22",
+    "jammed": 0,
+    "trades": 1,
+    "year": 2026
+  },
   "20036891": {
     "fetched_at": "2026-11-24",
     "jammed": 0,
@@ -36207,6 +36213,12 @@
     "fetched_at": "2026-12-17",
     "jammed": 13,
     "trades": 54,
+    "year": 2026
+  },
+  "20038037": {
+    "fetched_at": "2026-12-22",
+    "jammed": 4,
+    "trades": 21,
     "year": 2026
   },
   "20038041": {
@@ -51055,6 +51067,36 @@
   },
   "9116437": {
     "fetched_at": "2026-12-11",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116446": {
+    "fetched_at": "2026-12-22",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116447": {
+    "fetched_at": "2026-12-22",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116448": {
+    "fetched_at": "2026-12-22",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116449": {
+    "fetched_at": "2026-12-22",
+    "jammed": 0,
+    "trades": 0,
+    "year": 2026
+  },
+  "9116452": {
+    "fetched_at": "2026-12-22",
     "jammed": 0,
     "trades": 0,
     "year": 2026
