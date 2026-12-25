@@ -270,6 +270,21 @@
     "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf"
   },
   {
+    "transaction_date": "12/11/2026",
+    "disclosure_date": "12/14/2026",
+    "ticker": "NVDA",
+    "asset_description": "NVIDIA Corporation - Common Stock",
+    "asset_type": "Stock",
+    "type": "Sale",
+    "amount": "$1,001 - $15,000",
+    "amount_mid": 8000,
+    "representative": "Dwight Evans",
+    "district": "PA03",
+    "owner": "Self",
+    "filing_id": "20038106",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf"
+  },
+  {
     "transaction_date": "11/20/2026",
     "disclosure_date": "12/11/2026",
     "ticker": "ACN",
