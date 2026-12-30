@@ -1,5 +1,20 @@
 [
   {
+    "transaction_date": "12/21/2026",
+    "disclosure_date": "12/24/2026",
+    "ticker": "K",
+    "asset_description": "Marathon Petroleum Corporation Common Stock (MPC) F\u0000\u0000\u0000\u0000\u0000 S\u0000\u0000\u0000\u0000\u0000: New S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000 O\u0000: David Taylor Trust > Sardinia Ready Mix 401 - Dave",
+    "asset_type": "Stock",
+    "type": "Purchase",
+    "amount": "$1,001 - $15,000",
+    "amount_mid": 8000,
+    "representative": "David J. Taylor",
+    "district": "OH02",
+    "owner": "Self",
+    "filing_id": "20038113",
+    "source_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf"
+  },
+  {
     "transaction_date": "12/17/2026",
     "disclosure_date": "12/18/2026",
     "ticker": "BOKF",

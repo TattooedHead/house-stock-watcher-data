@@ -36263,8 +36263,20 @@
     "trades": 17,
     "year": 2026
   },
+  "20038077": {
+    "fetched_at": "2026-12-30",
+    "jammed": 1,
+    "trades": 0,
+    "year": 2026
+  },
   "20038106": {
     "fetched_at": "2026-12-25",
+    "jammed": 0,
+    "trades": 1,
+    "year": 2026
+  },
+  "20038113": {
+    "fetched_at": "2026-12-30",
     "jammed": 0,
     "trades": 1,
     "year": 2026
